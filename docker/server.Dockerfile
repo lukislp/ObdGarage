@@ -28,7 +28,7 @@ RUN dotnet publish "src/ObdGarage.Server/ObdGarage.Server.csproj" \
     /p:UseAppHost=false
 
 # ---------- Runtime ----------
-FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:db6fcdd710c211641d62440426fc18c60a374901a3d50a9861efb033d09dfd5c AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:70aed2775011f119f2f2cca25a498b252db7bd67e6a683fd2b76ac729c21e784 AS runtime
 WORKDIR /app
 
 RUN getent group app || groupadd --system app \
