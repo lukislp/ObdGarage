@@ -39,7 +39,7 @@ RUN dotnet publish "src/ObdGarage.Web/ObdGarage.Web.csproj" \
     /p:StaticWebAssetsCopyToOutput=true
 
 # ---------- Runtime ----------
-FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:70aed2775011f119f2f2cca25a498b252db7bd67e6a683fd2b76ac729c21e784 AS runtime
+FROM mcr.microsoft.com/dotnet/aspnet:10.0@sha256:a84a78a01d38f9fe54058562a507c0fc24f9193625a4d3df124755a985d14d72 AS runtime
 WORKDIR /app
 
 RUN getent group app || groupadd --system app \
